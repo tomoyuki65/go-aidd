@@ -116,7 +116,7 @@ github:
 ai:
   type: "Gemini CLI"
 ```  
-> ※ Only "Gemini CLI" has been tested. Other tools may not work properly.  
+> ※ However, Claude Code has not been tested.  
   
 <br>
   

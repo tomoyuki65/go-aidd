@@ -95,9 +95,9 @@ func createCmdForAiProcessing(cfg *config.Config, prompt string) (*exec.Cmd, err
 		}
 		return cmd, nil
 	case "Codex":
-		cmd := exec.Command("codex", "-y", prompt)
+		cmd := exec.Command("codex", "exec", "--dangerously-bypass-approvals-and-sandbox", "--skip-git-repo-check", prompt)
 		if len(cfg.AI.Model) > 0 {
-			cmd = exec.Command("codex", "-y", "--model", cfg.AI.Model, prompt)
+			cmd = exec.Command("codex", "exec", "--dangerously-bypass-approvals-and-sandbox", "--skip-git-repo-check", "--model", cfg.AI.Model, prompt)
 		}
 		return cmd, nil
 	case "GitHub Copilot CLI":
