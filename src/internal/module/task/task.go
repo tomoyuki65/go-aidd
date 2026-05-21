@@ -82,11 +82,19 @@ func createCmdForGitClone(cfg *config.Config, branchName string) (*exec.Cmd, err
 // Create commands for AI processing
 func createCmdForAiProcessing(cfg *config.Config, prompt string) (*exec.Cmd, error) {
 	switch cfg.AI.Type {
-	case "Gemini CLI":
+	case "Gemini CLI": // deprecated, will be removed in a future release
 		cmd := exec.Command("gemini", "-p", prompt, "-y")
 		if len(cfg.AI.Model) > 0 {
 			cmd.Args = append(cmd.Args, "-m", cfg.AI.Model)
 		}
+		return cmd, nil
+	case "Antigravity CLI": // AI model selection is not supported
+		// Get the current working directory
+		wd, err := os.Getwd()
+		if err != nil {
+			return nil, fmt.Errorf("failed to get wd: %w", err)
+		}
+		cmd := exec.Command("agy", "--add-dir", wd, "--dangerously-skip-permissions", "-p", prompt)
 		return cmd, nil
 	case "Claude Code":
 		cmd := exec.Command("claude", "-p", prompt, "-y")

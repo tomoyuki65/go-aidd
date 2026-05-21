@@ -114,7 +114,7 @@ github:
 ・タスク実行時に利用するAIツールを変更したい場合は、ai.typeの値を修正して下さい。  
 ```
 ai:
-  type: "Gemini CLI"
+  type: "Antigravity CLI"
 ```  
 > ※ ただし、Claude Codeは動作未検証です。  
   
@@ -192,6 +192,7 @@ make run-windows
 - X (Twitter): https://x.com/tomoyuki65
 - Golang-Tech: https://golang.tomoyuki65.com
 - YouTube: https://www.youtube.com/@tomoyuki_go
+- Substack: https://substack.com/@tomoyuki65
   
 <br>
   
