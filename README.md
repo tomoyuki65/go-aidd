@@ -114,7 +114,7 @@ github:
 ・To change the AI tool used for task execution, modify the ai.type value.  
 ```
 ai:
-  type: "Gemini CLI"
+  type: "Antigravity CLI"
 ```  
 > ※ However, Claude Code has not been tested.  
   
@@ -192,6 +192,7 @@ This option exits the application.
 - X (Twitter): https://x.com/tomoyuki65
 - Golang-Tech: https://golang.tomoyuki65.com
 - YouTube: https://www.youtube.com/@tomoyuki_go
+- Substack: https://substack.com/@tomoyuki65
   
 <br>
   

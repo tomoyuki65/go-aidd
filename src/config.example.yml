@@ -32,11 +32,12 @@ task:
   skip_exec_revision: false
 ai:
   # Options:
-  #   - Gemini CLI
+  #   - Gemini CLI (deprecated, will be removed in a future release)
+  #   - Antigravity CLI (AI model selection is not supported)
   #   - Claude Code
   #   - Codex
   #   - GitHub Copilot CLI
-  # Note: Only Gemini CLI has been tested; other options are unverified
-  type: "Gemini CLI"
-  # Set when you want to specify the model (e.g., gemini-2.5-pro、gemini-2.5-flash)
+  # Note: However, Claude Code has not been tested.
+  type: "Antigravity CLI"
+  # Set when you want to specify the model (e.g., gpt-5.2、gpt-5.5)
   model: ""
